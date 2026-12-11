@@ -1,0 +1,6 @@
+body{background:#0b1b33;color:#fff;font-family:Arial,sans-serif;margin:0;padding:16px}
+h1,h2{color:#f5c518;text-align:center}
+form,.card{background:#13294b;border-radius:14px;padding:16px;max-width:480px;margin:16px auto;box-shadow:0 4px 14px #0008}
+label{display:block;margin-top:12px;font-weight:bold;color:#f5c518}
+input,select,textarea{width:100%;padding:12px;margin-top:6px;border:none;border-radius:10px;font-size:16px;box-sizing:border-box}
+button{width:100%;margin-top:18px;padding:14px;background:#f5c518;color:#0b1b33;font-weight:bold;font-size:17px;border:none;border-radius:10px}

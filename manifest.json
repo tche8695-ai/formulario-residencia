@@ -1,10 +1,10 @@
 {
-  "name": "Despachante 12 Horas",
+  "name": "Garagem da Serra",
   "short_name": "Despachante",
   "start_url": "index.html",
   "display": "standalone",
-  "background_color": "#1e3a5f",
-  "theme_color": "#1e3a5f",
+  "background_color": "#0b1b33",
+  "theme_color": "#0b1b33",
   "icons": [
     {
       "src": "icon.png",
